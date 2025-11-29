@@ -3,7 +3,7 @@
 [ホーム](Home)
 
 <details>
-  <summary>[Windowsでの利用方法](windows)</summary>
+  <summary><a href="windows">Windowsでの利用方法</summary>
   
   - [WSL](windows#wslwindows-subsystem-for-linux)
   - a
